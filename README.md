@@ -4,6 +4,16 @@
 
 ## Установка
 
+**Установка вместе с дополнениями.** Отправьте в Codex одно сообщение:
+
+> Используй skill-installer и установи навык из https://github.com/Lsk453/verst/tree/main/verst, если его ещё нет. Затем прочитай references/setup.md в установленном Verst, проверь дополнения и предложи поставить недостающие одним списком.
+
+Если Verst уже установлен, напишите «Verst, установи все дополнительные навыки» (пункт 9). Чтобы только сравнить версии, напишите «Verst, проверь обновления» (пункт 10). Само скачивание ZIP ничего не запускает.
+
+Комплект включает Frontend Design, Taste Skill, Impeccable, Web Design Guidelines, Web Animation Design, Emil Design Eng и Graphify. Нужны Python 3.11.5–3.14 с pip и venv, Git, штатный skill-installer Codex, доступ к GitHub и PyPI. Установка сохраняет существующие копии. [Подробности и команды](verst/references/setup.md).
+
+### Ручная установка только Verst
+
 1. Нажмите **Code → Download ZIP** и распакуйте архив.
 2. Скопируйте внутреннюю папку [verst](verst) в ~/.agents/skills/ для всех проектов или в .agents/skills/ внутри одного проекта. В Windows домашняя папка пользователя обозначается %USERPROFILE%.
 3. Проверьте, что получился путь .agents/skills/verst/SKILL.md и рядом лежит папка references. Откройте новый чат Codex в папке проекта.
